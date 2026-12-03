@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inside Out Gallery</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+      <a href = "#main" class="skip">Skip to Main Content</a>
+        <nav>
+            <ul>
+                <li><a href = "index.html">Movie Series</a></li>
+                <li><a href = "emotions.html">Emotions</a></li>
+                <li><a href = "worlds.html">Worlds</a></li>
+                <li class="active"><a href = "gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
+    <h1>Behind Scenes...</h1>
+    </header>
+
+    <main id="main">
+
+    <section class="gallery">
+        <img src="img/gallery/io_joy3.webp" alt="">
+        <img class="vertical1" src="img/gallery/io_joy4.webp" alt="">
+        <img src="img/gallery/joy2.webp" alt="">
+        <img src="img/gallery/joy3.webp" alt="">
+        <img src="img/gallery/io_sad3.webp" alt="">
+        <img class="vertical2" src="img/gallery/io_sad6.webp" alt="">
+        <img src="img/gallery/io_fear4.webp" alt="">
+        <img src="img/gallery/io_disgust1.webp" alt="">
+        <img src="img/gallery/io_disgust5.webp" alt="">
+        <img class="vertical3" src="img/gallery/io_anger2.webp" alt="">
+        <img class="vertical3" src="img/gallery/io_anger5.webp" alt="">
+        <img src="img/gallery/anxiety3.webp" alt="">
+        <img src="img/gallery/embar3.webp" alt="">
+        <img class="vertical4" src="img/gallery/ennui2.webp" alt="">
+        <img src="img/gallery/ennui3.webp" alt="">
+        <img src="img/gallery/envy2.webp" alt="">
+        <img src="img/gallery/envy3.webp" alt="">
+    </section>
+
+
+  <aside>
+    <div>
+      <h2>Quiz: Which Inside Out Character are You?</h2>
+      <a href="https://news.disney.com/quiz-which-inside-out-character-are-you"> Take Quiz</a>
+      <p>Ever wonder who’s running the console inside your head? Take Disney’s quick 11-question quiz to discover which Inside Out character truly matches your personality—and share your results!</p>
+    </div>
+    </aside>
+
+    </main>
+
+    <footer>
+     <div class="copyright">
+        <p>&copy; Copyright <span id="year"></span> Valeria Zhou from University of Michigan</p>
+    </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").innerHTML = new Date().getFullYear();
+    </script>
+</body>
+</html>

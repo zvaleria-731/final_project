@@ -1,0 +1,409 @@
+/* General styling */
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  background: linear-gradient(to bottom, #162C70, #290044);
+  color: #ffffff;
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 4.5vw;
+  line-height: 1.15;
+  padding: 0;
+}
+
+main{
+     margin-left: 5%;
+     margin-right: 5%;
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+  font-weight:700;
+}
+
+h1 {
+  font-size: 2em;
+  text-align: center;
+}
+
+h2, h3 {
+  text-align: left;
+  padding-top: 2%;
+}
+
+h2 {
+  font-size: 1.5em;
+}
+
+h3 {
+  font-size: 1.3em;
+}
+
+p,li{
+     line-height: 1.5;
+}
+
+p{
+     padding-top: 1rem;
+}
+
+a{
+     color:#EAEB85;
+     text-decoration:none;
+     padding-bottom: 2%;
+}
+
+img{
+     display:block;
+     margin: auto;
+     width: 80%;
+     margin-top: 2vh;
+     margin-bottom: 2vh;
+}
+
+
+main li{
+     margin-left:5%;
+}
+
+main li a{
+     font-style: normal;
+     text-decoration: underline;
+}
+
+button{
+     display:block;
+     margin:auto;
+     font-size: 1.1em;
+     font-family: "Agrave Pro", cursive;
+     font-optical-sizing: auto;
+     font-weight: 700;
+     border: outset 4px #ffffff;
+}
+
+#grow-btn, #return-btn{
+     margin-left: auto;
+     margin-right: 2%;
+     margin-bottom: 1rem;
+     color: #000000;
+}
+
+#grow-btn{
+     background-color: #F48759;
+}
+#return-btn{
+     background-color: #EAEB85;
+}
+
+.emotion-container button{
+     padding: 1%;
+     margin-top: 5%;
+}
+
+.new-emotions{
+     display:none;
+}
+
+
+/* ---------------------------------- */
+/* Responsive design for link navigation */
+a:hover, a:focus{
+     text-decoration:underline;
+}
+
+:focus{
+     border: 2px dashed #EAEB85;
+}
+
+a.skip{   
+  left: 0;
+  padding: 6px;
+  -webkit-transition: top 1s ease-out;
+  transition: top 1s ease-out;
+  z-index: 1000;
+  position: absolute;
+  top: -20vh;
+}
+
+a.skip:focus{
+     top: 50px;
+}
+
+
+/* ---------------------------------- */
+/* Navigation design */
+nav {
+     position: relative;
+     width: 100%;
+     height: 20vh;
+     background-image:url("../img/belief1.webp");
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     padding: 2% 0;
+}
+
+nav ul {
+     display: flex;
+     align-items: center;
+     gap: 5px;
+     padding: 0;
+     list-style: none;
+     font-weight:bold;
+     text-align: center;
+     justify-content: space-around;
+}
+
+nav li {
+     display: block;
+     font-size: 1em;
+     text-align: center;
+     padding: 0;
+}
+
+nav a {
+     display: block;
+     background: linear-gradient(to right bottom, #ff6082, #ffe4f6);
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+     font-weight: bold;
+     text-decoration: none;
+     padding: 5px;
+     position: relative;
+     top: 15vh;
+}
+
+nav .active a {
+     text-decoration: underline 2px;
+}
+
+/* ---------------------------------- */
+/* Button styling */
+#joy-btn{
+     background-color: #EAEB85;
+     color:#000000;
+}
+
+#sadness-btn{
+     background-color: #86B8F2;
+     color:#000000;
+}
+
+#anger-btn{
+     background-color: #DDC9DB;
+     color:#AA1C20;
+}
+
+
+#fear-btn{
+     background-color: #C1A7C7;
+     color:#000000;
+}
+
+#disgust-btn{
+     background-color: #2D8518;
+     color:#ffffff;
+}
+
+/* ---------------------------------- */
+/* Aside box */
+aside{
+     border: 2px dashed #EAEB85 ;
+     width: 85%;
+     margin: 1rem auto;
+     padding: 1%;
+     text-align: center;
+}
+
+aside div{
+     margin-block: 1%;
+}
+
+aside a{
+     display: inline-block;
+     background-color: #EAEB85 ;
+     border: outset 4px #56A7F4;
+     color:#00274c;
+     padding: 1% 2%;
+     margin-top:0.5rem;
+     font-weight: 700;
+}
+
+aside h2{
+     text-align: center;
+}
+
+aside p{
+     padding-top: 0.5rem;
+}
+
+/* ---------------------------------- */
+/* footer styling */
+footer{
+  width: 100%;
+  color: #ffffff;
+  padding: 2%;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+footer a{
+     color:#56A7F4;
+     text-decoration: underline;
+}
+
+footer a, footer p{
+     line-height:2;
+}
+
+
+/* ---------------------------------- */
+/* Container styling */
+.movie-container,.worlds-container, .gallery{
+     display: grid;
+     grid-template-columns: repeat(2,minmax(0,1fr));
+     gap: 10px;
+     align-items: center;
+}
+
+.emotion-container{
+     display: grid;
+     grid-template-columns: repeat(3,minmax(0,1fr));
+     gap: 10px;
+}
+
+.movie-container section, .emotion-container section, .worlds-container section{
+     grid-column: 1/-1;
+}
+
+.emotion-container img{
+     width: 50%;
+     aspect-ratio: 3/4;
+     object-fit: cover;
+     object-position: center;
+}
+
+.gallery img.vertical1{
+     grid-column: 1/2;
+     grid-row:1/3;
+}
+
+.gallery img.vertical2{
+     grid-column: 2/3;
+     grid-row:3/5;
+}
+
+.gallery img.vertical3{
+     grid-row:5/7;
+}
+
+.gallery img.vertical4{
+     grid-row:7/9;
+}
+
+/* ---------------------------------- */
+/* Desktop view stling */
+@media screen and (min-width: 1000px){
+     main{
+          margin: 2%;
+     }
+     body{
+          font-size: 1.8vw;
+          line-height:1;
+     }
+
+     nav {
+     height: 30vh;
+     position: relative;
+     }
+
+
+     nav ul {
+     position: relative;
+     top: 80px;
+     flex-flow: row wrap;
+     }
+
+     nav li{
+          font-size: 2rem;
+     }
+
+     h1{
+          line-height:1.3;
+          padding: 2% 2% 0 2%;
+     }
+
+     h2, h3{
+          line-height: 1.3;
+          text-align:center;
+     }
+
+     a {
+          line-height: 1.5;
+     }
+
+     aside h3{
+          padding-bottom: 2%;
+     }
+
+     aside{
+          width: 50%;
+          position:relative;
+          top: 25px;
+     }
+
+     .movie-container, .emotion-container, .worlds-container, .gallery{
+          gap: 30px;
+          margin-bottom: 30px;
+     }
+
+     .movie-container{
+          align-items:start;
+     }
+
+     .movie-container section{
+          padding: 5%;
+          grid-column: auto;
+     }
+
+     .movie-container ul li{
+          text-align: center;
+          list-style-type: none;
+     }
+
+     .gallery{
+          grid-template-columns: repeat(3,minmax(0,1fr));
+     }
+     .emotion-container section:nth-child(3n+1), .worlds-container section:nth-child(odd){
+          grid-column: 1/2;
+     }
+     .emotion-container section:nth-child(3n+2), .worlds-container section:nth-child(even){
+          grid-column: 2/3;
+     }
+     .emotion-container section:nth-child(3n+3){
+          grid-column: 3/4;
+     }
+     
+     .footer p{
+          line-height:1;
+     }
+
+     .gallery{
+          align-items: center;
+     }
+     .gallery img{
+          width: 100%;
+     }
+
+     .gallery img.vertical2{
+          grid-column: 3/4;
+     }
+
+     .gallery img.vertical4{
+          grid-column: 1/2;
+     }
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inside Out Emotions</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+      <a href = "#main" class="skip">Skip to Main Content</a>
+        <nav>
+            <ul>
+                <li ><a href = "index.html">Movie Series</a></li>
+                <li class="active"><a href = "emotions.html">Emotions</a></li>
+                <li><a href = "worlds.html">Worlds</a></li>
+                <li><a href = "gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
+    <h1>Emotions in Riley's Mind</h1>
+    </header>
+
+    <main id="main">
+    <button id="grow-btn">Grow to A Newly Minted Teenager...</button>
+    <button id="return-btn">Return to a Kid...</button>
+    <section class="emotion-container">
+    <section class="joy">
+        <h2>Joy</h2>
+        <button id="joy-btn" class="sub-btn">Growing with Riley</button>
+        <img src="img/joy_poster.jpeg" alt="">
+        <p id="joy-txt">Joy’s goal has always been to make sure Riley stays happy. She is lighthearted, optimistic and determined to find the fun in every situation. Joy sees challenges in Riley’s life as opportunities, and the less happy moments as hiccups on the way back to something great. As long as Riley is happy, so is Joy.</p>
+    </section>
+
+    <section class="sadness">
+        <h2>Sadness</h2>
+        <button id="sadness-btn" class="sub-btn">Growing with Riley</button>
+        <img src="img/sadness_poster.jpeg" alt="">
+        <p id="sadness-txt">None of the other Emotions really understand what Sadness’s role is. Sadness would love to be more optimistic and helpful in keeping Riley happy, but she finds it so hard to be positive. Sometimes it seems like the best thing to do is just lie on the floor and have a good cry.</p>
+    </section>
+
+    <section class="anger">
+        <h2>Anger</h2>
+        <button id="anger-btn" class="sub-btn">Growing with Riley</button>
+        <img src="img/anger_poster.jpeg" alt="">
+        <p id="anger-txt">Anger feels very passionately about making sure things are fair for Riley. He has a fiery spirit and tends to explode (literally) when things don’t go as planned. He is quick to overreact and has little patience for life’s imperfections.</p>
+    </section>
+
+    <section class="fear">
+        <h2>Fear</h2>
+        <button id="fear-btn" class="sub-btn">Growing with Riley</button>
+        <img src="img/fear_poster.jpeg" alt="">
+        <p id="fear-txt">Fear’s main job is to protect Riley and keep her safe. He is constantly on the lookout for potential disasters, and spends time evaluating the possible dangers, pitfalls and risk involved in Riley’s everyday activities. There are very few activities and events that Fear does not find to be dangerous and possibly fatal.</p>
+    </section>
+
+    <section class="disgust">
+        <h2>Disgust</h2>
+        <button id="disgust-btn" class="sub-btn">Growing with Riley</button>
+        <img src="img/disgust_poster.jpeg" alt="">
+        <p id="disgust-txt">Disgust is highly opinionated, extremely honest and prevents Riley from getting poisoned – both physically and socially. She keeps a careful eye on the people, places and things that Riley comes into contact with – whether that’s broccoli or last year’s fashion trend. Disgust always has the best of intentions and refuses to lower her standards.</p>
+    </section>
+
+    <section class="anxiety new-emotions">
+        <h2>Anxiety</h2>
+        <img src="img/anxiety_poster.jpeg" alt="">
+        <p>A bundle of frazzled energy, Anxiety enthusiastically ensures Riley’s prepared for every possible negative outcome. Protecting the new teen from the dangers she can’t see, Anxiety is determined to make sure Riley fits in with her high school peers at all costs. Armed with meticulously organized lists and plans to make sure Riley never makes a mistake, Anxiety thinks ten steps ahead and isn’t shy about sharing worst case scenarios. Anxiety knows she’s a lot to deal with, but feels pushing Riley toward perfection means being that much closer to achieving her goals.</p>
+    </section>
+
+    <section class="ennui new-emotions">
+        <h2>Ennui</h2>
+        <img src="img/ennui_poster.jpeg" alt="">
+        <p>Ennui is one of Riley’s new emotions, and she couldn’t care less. Bored and lethargic with a well-practiced eye-roll, Ennui adds the perfect amount of teenage apathy to Riley’s personality, when she feels like it. The best part? She doesn’t even have to get up off the couch — Ennui can work the console remotely using her mobile app.</p>
+    </section>
+
+    <section class="envy new-emotions">
+        <h2>Envy</h2>
+        <img src="img/envy_poster.jpeg" alt="">
+        <p>Envy may be small, but she sure knows what she wants. She’s perpetually jealous of everything everyone else has – and is not afraid to pine over it. Envy’s wishful thinking and fascination with the newest, coolest thing pulls her attention in all directions and longs for what Riley doesn’t have.</p>
+    </section>
+
+    <section class="embarrassment new-emotions">
+        <h2>Embarrassment</h2>
+        <img src="img/embarr_poster.jpeg" alt="">
+        <p>Embarrassment likes to lay low, which isn’t easy for this burly guy with a bright blush-pink complexion. Shy and decidedly quiet, Embarrassment is ready to flop onto the Headquarters console at the first sight of social awkwardness.</p>
+    </section>
+</section>
+
+  <aside>
+    <div>
+      <h2>Let's explore other worlds outside headquarters</h2>
+      <a href="worlds.html"> One Click to Another World</a>
+      <p>Pushing all those buttons in Headquarters is hard work, yet it’s only one piece of the puzzle. Let’s venture past the console to explore the vast, imaginative worlds beyond!</p>
+    </div>
+    </aside>
+
+    </main>
+
+    <footer>
+     <div class="copyright">
+        <p>&copy; Copyright <span id="year"></span> Valeria Zhou from University of Michigan</p>
+    </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").innerHTML = new Date().getFullYear();
+    </script>
+</body>
+<script src="js/emotions.js"></script>
+</html>
